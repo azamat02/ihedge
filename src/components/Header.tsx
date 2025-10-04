@@ -2,7 +2,7 @@ import logo from '../assets/logo.png';
 
 export default function Header() {
   return (
-    <header className="relative w-full h-[100px]">
+    <header className="relative w-full h-[100px]lf">
       {/* Logo */}
       <div
         className="absolute h-[48px] w-[125px] left-[100px] top-1/2 -translate-y-1/2 overflow-hidden"
